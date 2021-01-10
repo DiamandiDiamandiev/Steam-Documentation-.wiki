@@ -1,5 +1,5 @@
 # Summary
-In this section you will see how to install steam application on your device.
+In This Section You Will See How to Install Steam Application on Your Device.
 
 # Prerequisites
 Steam has system minimum requirements as it follows:
