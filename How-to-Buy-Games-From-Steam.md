@@ -5,6 +5,7 @@ Here You Will Learn How to Buy Games for Your Steam Account
 * You Must Have a Debit Card
 * You Must Have a Steam Account and be Logged in
 * You Must Have Steam Installed on Your Device
+Note: It Does Not Matter What Curency You're Using.It You Will be Charged For US Dollar Exchange Rate Regardless of Your Currency. 
 
 # Steps
 1. Go to Store
