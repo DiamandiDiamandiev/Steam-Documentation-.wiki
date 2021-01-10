@@ -13,3 +13,13 @@ Steam has system minimum requirements as it follows:
 # Steps
 1. Navigate to Steam's Website
 2. Click on Install Steam at the Top Right Corner
+
+![](https://github.com/DiamandiDiamandiev/Steam-Documentation-/blob/main/steam.png)
+
+3. Choose an Operation System Supported by Your Device
+
+![](https://github.com/DiamandiDiamandiev/Steam-Documentation-/blob/main/Install.png)
+Legend: Blue - Windows, Red - Mac , Purple- Linux
+
+# Result
+After Performing the Steps You Will Have Steam on Your Computer/Laptop 
